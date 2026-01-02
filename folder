@@ -1,0 +1,13 @@
+personal-chat-app/
+│
+├── server/
+│   ├── models/
+│   ├── routes/
+│   ├── uploads/
+│   ├── server.js
+│
+├── client/
+│   ├── public/
+│   ├── src/
+│
+└── README.md

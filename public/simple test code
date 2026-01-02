@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <h1>Server Working ✅</h1>
+  <a href="chat.html">Go to Chat</a>
+</body>
+</html>

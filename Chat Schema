@@ -1,0 +1,5 @@
+const ChatSchema = new mongoose.Schema({
+    sender: String,
+    message: String,
+    time: Date
+});

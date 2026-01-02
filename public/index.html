@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- ...existing code... -->
+
+    <head>
+        <!-- ...existing code... -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- ...existing code... -->
+    </head>
+    <!-- ...existing code... -->
+    <meta charset="utf-8">
+    <title>Private Login</title>
+</head>
+
+<body>
+    <h2>My Personal Web</h2>
+
+    <input type="password" id="pass" placeholder="Enter password" />
+    <button onclick="login()">Login</button>
+
+    <script>
+        function login() {
+            const pass = document.getElementById("pass").value;
+            if (pass === "1234") {
+                window.location.href = "chat.html";
+            } else {
+                alert("Wrong password");
+            }
+        }
+    </script>
+</body>
+
+</html>

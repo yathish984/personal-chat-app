@@ -1,0 +1,16 @@
+<input id="msg" placeholder="Type message" />
+<button onclick="send()">Send</button>
+
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+<script>
+    const socket = io("http://localhost:5000");
+
+    function send() {
+        const msg = document.getElementById("msg").value;
+        socket.emit("message", msg);
+    }
+
+    socket.on("message", (msg) => {
+        console.log(msg);
+    });
+</script>
